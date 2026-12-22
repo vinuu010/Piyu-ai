@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="piyu_bg">#090714</color>
+    <color name="piyu_surface">#151027</color>
+    <color name="piyu_purple">#A855F7</color>
+    <color name="piyu_violet">#6D28D9</color>
+</resources>

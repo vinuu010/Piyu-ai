@@ -1,0 +1,6 @@
+{
+  "name": "ZOYA AI",
+  "description": "Your Smart Personal AI Companion — real-time multilingual Gemini Live voice assistant, safe device actions, web research, YouTube & Instagram studio, and daily productivity.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

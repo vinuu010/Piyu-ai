@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PiyuAI" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/piyu_bg</item>
+        <item name="android:statusBarColor">@color/piyu_bg</item>
+        <item name="android:navigationBarColor">@color/piyu_surface</item>
+    </style>
+
+    <style name="Theme.PiyuAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/piyu_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_piyu</item>
+        <item name="postSplashScreenTheme">@style/Theme.PiyuAI</item>
+    </style>
+</resources>
